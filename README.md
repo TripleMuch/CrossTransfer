@@ -32,7 +32,7 @@ At startup, press `2` to use the program in English.
 
 Pressing ENTER stops sharing and does not delete your files. If you close the window with X, sharing stays on; run the program again and press ENTER.
 
-### Android (Xiaomi)
+### Android
 Use a file manager with SMB support (e.g. CX File Explorer, Solid Explorer). Server: the IP address shown on screen, port: 445, user: `ipadaktarim`, share name: `iPad`.
 
 ### Networks
@@ -56,7 +56,7 @@ Do not run it on shared networks (cafés, schools, hotels). Do not share your pa
 
 ## Türkçe (TR)
 
-Windows laptop ile iPad (veya Android telefon) arasında yerel ağ üzerinden dosya aktarın.
+Windows laptop ile iPad veya Android telefon arasında yerel ağ üzerinden dosya aktarın.
 
 ### Dosyalar
 - `Baslat.bat`: programı başlatır.
@@ -77,7 +77,7 @@ Windows laptop ile iPad (veya Android telefon) arasında yerel ağ üzerinden do
 
 ENTER paylaşımı kapatır, dosyalarınız silinmez. Pencereyi X ile kapatırsanız paylaşım açık kalır; programı tekrar çalıştırıp ENTER'a basın.
 
-### Android (Xiaomi)
+### Android
 SMB destekleyen bir dosya yöneticisi kullanın (ör. CX Dosya Gezgini, Solid Explorer). Sunucu: ekrandaki IP adresi, port: 445, kullanıcı: `ipadaktarim`, paylaşım adı: `iPad`.
 
 ### Ağlar
